@@ -1,0 +1,13 @@
+effective_date,source,state,terminal,fuel,price_cpl,captured_at
+2026-12-15,bp-tgp,NSW,Newcastle,e10,186.73,2026-12-15T03:15:40Z
+2026-12-15,bp-tgp,NSW,Newcastle,ulp,188.16,2026-12-15T03:15:40Z
+2026-12-15,bp-tgp,NSW,Sydney-Botany,e10,183.88,2026-12-15T03:15:40Z
+2026-12-15,bp-tgp,NSW,Sydney-Botany,ulp,185.34,2026-12-15T03:15:40Z
+2026-12-15,bp-tgp,NSW,Sydney-Silverwater,e10,183.88,2026-12-15T03:15:40Z
+2026-12-15,bp-tgp,NSW,Sydney-Silverwater,ulp,185.34,2026-12-15T03:15:40Z
+2026-12-16,bp-tgp,NSW,Newcastle,e10,186.23,2026-12-15T03:15:40Z
+2026-12-16,bp-tgp,NSW,Newcastle,ulp,187.66,2026-12-15T03:15:40Z
+2026-12-16,bp-tgp,NSW,Sydney-Botany,e10,183.12,2026-12-15T03:15:40Z
+2026-12-16,bp-tgp,NSW,Sydney-Botany,ulp,184.58,2026-12-15T03:15:40Z
+2026-12-16,bp-tgp,NSW,Sydney-Silverwater,e10,183.12,2026-12-15T03:15:40Z
+2026-12-16,bp-tgp,NSW,Sydney-Silverwater,ulp,184.58,2026-12-15T03:15:40Z

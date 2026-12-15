@@ -1,0 +1,32 @@
+{
+  "generated": "2026-12-15T05:05:38.952Z",
+  "columns": [
+    "effective_date",
+    "source",
+    "state",
+    "terminal",
+    "fuel",
+    "price_cpl",
+    "captured_at"
+  ],
+  "views": {
+    "nsw": {
+      "description": "NSW prices for the client spreadsheet",
+      "current": {
+        "path": "nsw/current.csv",
+        "rows": 12,
+        "dates": [
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "history": [
+        {
+          "path": "nsw/history/2026-Q4.csv",
+          "rows": 12
+        }
+      ]
+    }
+  },
+  "warnings": []
+}

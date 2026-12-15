@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Fuel tracker: published files</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Fuel tracker</h1>
+    <p>Terminal gate prices, published as CSV files for use in Excel and other tools. Prices are as published by each supplier.</p>
+
+    <h2>Files</h2>
+    <ul>
+      <li><a href="nsw/current.csv">nsw/current.csv</a>: prices in effect now, and any later-dated prices already published.</li>
+      <li><code>nsw/history/&lt;year&gt;-Q&lt;n&gt;.csv</code>: every price, one file per calendar quarter, for example <code>nsw/history/2027-Q1.csv</code>.</li>
+      <li><a href="manifest.json">manifest.json</a>: when the files were last built, and what each one holds.</li>
+    </ul>
+
+    <h2>Columns</h2>
+    <table>
+      <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><code>effective_date</code></td><td>The day the price applies to (YYYY-MM-DD).</td></tr>
+        <tr><td><code>source</code></td><td>The supplier's published list the price came from.</td></tr>
+        <tr><td><code>state</code></td><td>State or territory code.</td></tr>
+        <tr><td><code>terminal</code></td><td>Terminal name, as the supplier publishes it.</td></tr>
+        <tr><td><code>fuel</code></td><td>ulp (91), pulp (95), pulp98, e10, diesel or biodiesel.</td></tr>
+        <tr><td><code>price_cpl</code></td><td>Australian cents per litre, GST included.</td></tr>
+        <tr><td><code>captured_at</code></td><td>When the price was read (UTC). If a price was revised, the latest reading is shown.</td></tr>
+      </tbody>
+    </table>
+
+    <p class="note">Updated twice a day. Paths and column names are kept stable so workbooks can refer to them.</p>
+  </main>
+</body>
+</html>
