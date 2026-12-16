@@ -11,3 +11,15 @@ effective_date,source,state,terminal,fuel,price_cpl,captured_at
 2026-12-16,bp-tgp,NSW,Sydney-Silverwater,ulp,184.58,2026-12-15T03:15:40Z
 2026-12-16,viva-tgp,NSW,SYDNEY,e10,186.13,2026-12-15T06:23:17Z
 2026-12-16,viva-tgp,NSW,SYDNEY,ulp,186.29,2026-12-15T06:23:17Z
+2026-12-17,ampol-tgp,NSW,Newcastle,e10,191.37,2026-12-16T06:00:01Z
+2026-12-17,ampol-tgp,NSW,Newcastle,ulp,191.84,2026-12-16T06:00:01Z
+2026-12-17,ampol-tgp,NSW,Sydney,e10,189.23,2026-12-16T06:00:01Z
+2026-12-17,ampol-tgp,NSW,Sydney,ulp,190.32,2026-12-16T06:00:01Z
+2026-12-17,bp-tgp,NSW,Newcastle,e10,186.1,2026-12-16T06:00:00Z
+2026-12-17,bp-tgp,NSW,Newcastle,ulp,187.53,2026-12-16T06:00:00Z
+2026-12-17,bp-tgp,NSW,Sydney-Botany,e10,183.21,2026-12-16T06:00:00Z
+2026-12-17,bp-tgp,NSW,Sydney-Botany,ulp,184.68,2026-12-16T06:00:00Z
+2026-12-17,bp-tgp,NSW,Sydney-Silverwater,e10,183.21,2026-12-16T06:00:00Z
+2026-12-17,bp-tgp,NSW,Sydney-Silverwater,ulp,184.68,2026-12-16T06:00:00Z
+2026-12-17,viva-tgp,NSW,SYDNEY,e10,185.6,2026-12-16T06:00:00Z
+2026-12-17,viva-tgp,NSW,SYDNEY,ulp,185.79,2026-12-16T06:00:00Z

@@ -1,5 +1,5 @@
 {
-  "latest_capture": "2026-12-15T06:31:58Z",
+  "latest_capture": "2026-12-16T06:00:01Z",
   "columns": [
     "effective_date",
     "source",
@@ -14,15 +14,16 @@
       "description": "NSW prices for the client spreadsheet",
       "current": {
         "path": "nsw/current.csv",
-        "rows": 12,
+        "rows": 24,
         "dates": [
-          "2026-12-16"
+          "2026-12-16",
+          "2026-12-17"
         ]
       },
       "history": [
         {
           "path": "nsw/history/2026-Q4.csv",
-          "rows": 22
+          "rows": 34
         }
       ]
     }
